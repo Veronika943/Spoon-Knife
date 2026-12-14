@@ -1,4 +1,5 @@
 ### Well hello there!
+Изменил второй разработчик (ветка dev)
 Изменил первый разработчик (ветка dev-1)
 This repository is meant to provide an example for *forking* a repository on GitHub.
 
